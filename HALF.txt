@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eyy Candy - Serviços de Apoio Familiar</title>
+    
+    <!-- Favicon (ícone da aba) - Pode ser o mesmo logotipo ou um ícone -->
+    <link rel="icon" type="image/png" href="logo-favicon.png">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <meta name="description" content="Eyy Candy - Serviços de apoio familiar. Cuidamos da sua casa com responsabilidade e confiança. Cozinhar, limpar, lavar, engomar e cuidar de crianças.">
+    <style>
+
+
+
+
+
+  <!-- Carrossel de Imagens -->
+    <section class="image-carousel">
+        <div class="container">
+            <div class="carousel-container" id="carousel">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide">
+                        <img src="lavadeira.jpg" alt="Profissional de limpeza organizando uma casa">
+                        <div class="carousel-caption">
+                            <h3>Limpeza Profissional</h3>
+                            <p>Deixamos sua casa impecável e organizada</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="cozinheira.jpg" alt="Cozinheira preparando refeição saudável">
+                        <div class="carousel-caption">
+                            <h3>Preparação de Refeições</h3>
+                            <p>Cozinhamos refeições saudáveis e saborosas para sua família</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="baba.jpg" alt="Cuidadora brincando com criança">
+                        <div class="carousel-caption">
+                            <h3>Cuidado de Crianças</h3>
+                            <p>Atendimento especializado e carinhoso para os mais pequenos</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-btn prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <div class="carousel-dots" id="carouselDots">
+                    <button class="carousel-dot active" data-slide="0"></button>
+                    <button class="carousel-dot" data-slide="1"></button>
+                    <button class="carousel-dot" data-slide="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
